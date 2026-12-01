@@ -2,7 +2,7 @@
 
 | Estudio | Logo | Portada |
 |---|---|---|
-| 2:10 Animation | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/210%20Animation.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/210%20Animation.png) |
+| 210 Animation | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/210%20Animation.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/210%20Animation.png) |
 | 8bit | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/8bit.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/8bit.png) |
 | A-1 Pictures | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/A-1%20Pictures.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/A-1%20Pictures.png) |
 | A.C.G.T. | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/A.C.G.T..png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/A.C.G.T..png) |
@@ -56,6 +56,7 @@
 | Imagica Infos | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Imagica%20Infos.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Imagica%20Infos.png) |
 | J.C.Staff | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/J.C.Staff.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/J.C.Staff.png) |
 | Kamikaze Douga | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Kamikaze%20Douga.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Kamikaze%20Douga.png) |
+| Khara | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Khara.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Khara.png) |
 | Kinema Citrus | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Kinema%20Citrus.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Kinema%20Citrus.png) |
 | Kyoto Animation | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Kyoto%20Animation.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Kyoto%20Animation.png) |
 | Lay-duce | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Lay-duce.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Lay-duce.png) |
@@ -88,8 +89,8 @@
 | SANZIGEN | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/SANZIGEN.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/SANZIGEN.png) |
 | Satelight | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Satelight.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Satelight.png) |
 | Science SARU | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Science%20SARU.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Science%20SARU.png) |
-| Seven | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Seven.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Seven.png) |
 | Seven Arcs | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Seven%20Arcs.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Seven%20Arcs.png) |
+| Seven | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Seven.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Seven.png) |
 | Shaft | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Shaft.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Shaft.png) |
 | Shanghai Animation Film Studio | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Shanghai%20Animation%20Film%20Studio.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Shanghai%20Animation%20Film%20Studio.png) |
 | Shin-Ei Animation | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Shin-Ei%20Animation.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Shin-Ei%20Animation.png) |
@@ -100,7 +101,7 @@
 | Soyep | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Soyep.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Soyep.png) |
 | Sparkly Key Animation | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Sparkly%20Key%20Animation.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Sparkly%20Key%20Animation.png) |
 | Studio 3Hz | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%203Hz.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%203Hz.png) |
-| Studio 4°C | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%204C.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%204C.png) |
+| Studio 4C | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%204C.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%204C.png) |
 | Studio Colorido | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Colorido.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Colorido.png) |
 | Studio Comet | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Comet.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Comet.png) |
 | Studio Deen | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Deen.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Deen.png) |
@@ -110,6 +111,7 @@
 | Studio Gokumi | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Gokumi.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Gokumi.png) |
 | Studio Hibari | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Hibari.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Hibari.png) |
 | Studio KAI | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20KAI.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20KAI.png) |
+| Studio Ponoc | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Ponoc.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Ponoc.png) |
 | Studio PuYUKAI | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20PuYUKAI.png) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20PuYUKAI.png) |
 | Studio Signpost | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Studio%20Signpost.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Studio%20Signpost.png) |
 | Sunrise | [SVG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/logos/Sunrise.svg) | [PNG](https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/estudios/portadas/Sunrise.png) |
