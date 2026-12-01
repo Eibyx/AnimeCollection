@@ -647,6 +647,338 @@
         "heroBackdropUrl": null
       },
       {
+        "id": "5e7e1ebc-63e4-4ded-994c-21fc4bebd727",
+        "title": "Comedy",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249879",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249880",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249881",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249882",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249883",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249884",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249885",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249886",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249887",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249888",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249889",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249890",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249891",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249892",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.249893",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/ccr-54d3e811-5lqj5e/g%C3%A9neros/COMEDY.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249879"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249880"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249881"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249882"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249883"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249884"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249885"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249886"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249887"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249888"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249889"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249890"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249891"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249892"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.249893"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
         "id": "8c54c10a-dda3-44d7-9c91-8c0c08a78ea1",
         "title": "Crime",
         "sources": [
@@ -1906,338 +2238,6 @@
             "genre": null,
             "addonId": "aio-metadata",
             "catalogId": "mdblist.249954"
-          }
-        ],
-        "focusGifEnabled": true,
-        "heroBackdropUrl": null
-      },
-      {
-        "id": "5e7e1ebc-63e4-4ded-994c-21fc4bebd727",
-        "title": "Comedy",
-        "sources": [
-          {
-            "type": "series",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249879",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249880",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249881",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249882",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249883",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249884",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249885",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249886",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249887",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249888",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249889",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249890",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249891",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249892",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          },
-          {
-            "type": "all",
-            "genre": "None",
-            "title": null,
-            "sortBy": null,
-            "tmdbId": null,
-            "addonId": "aio-metadata",
-            "filters": null,
-            "sortHow": null,
-            "provider": "addon",
-            "catalogId": "mdblist.249893",
-            "mediaType": null,
-            "traktListId": null,
-            "tmdbSourceType": null
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "landscape",
-        "coverEmoji": null,
-        "focusGifUrl": null,
-        "heroVideoUrl": null,
-        "titleLogoUrl": null,
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/ccr-54d3e811-5lqj5e/g%C3%A9neros/COMEDY.png",
-        "catalogSources": [
-          {
-            "type": "series",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249879"
-          },
-          {
-            "type": "movie",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249880"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249881"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249882"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249883"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249884"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249885"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249886"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249887"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249888"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249889"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249890"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249891"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249892"
-          },
-          {
-            "type": "all",
-            "genre": null,
-            "addonId": "aio-metadata",
-            "catalogId": "mdblist.249893"
           }
         ],
         "focusGifEnabled": true,
