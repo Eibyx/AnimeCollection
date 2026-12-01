@@ -7585,5 +7585,817 @@
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
     "backdropImageUrl": null
+  },
+  {
+    "id": "03b82ddf-09e8-4715-a3d6-ac30289315b3",
+    "title": "Discover",
+    "folders": [
+      {
+        "id": "0363fa1c-c6b9-4cbd-b933-8e093197019f",
+        "title": "Trending Now",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250222",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TRENDING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TRENDING%20NOW.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250222"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "15263ccf-3651-44b5-bc7d-65a7b7c308f1",
+        "title": "Airing Now",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250223",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/AIRING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/AIRING%20NOW.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250223"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "d94bcf4b-166d-4ce5-9d8a-1faf9cf5475f",
+        "title": "New Releases",
+        "sources": [
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250224",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/NEW%20RELEASES.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/NEW%20RELEASES.png",
+        "catalogSources": [
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250224"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "0f99a159-73d0-499e-bc96-0ebcb7d1915c",
+        "title": "Recently Added",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250225",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/RECENTLY%20ADDED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/RECENTLY%20ADDED.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250225"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "fc42b17f-def8-48ab-8dcf-9531563ac238",
+        "title": "Coming Soon",
+        "sources": [
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250226",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/COMING%20SOON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/COMING%20SOON.png",
+        "catalogSources": [
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250226"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "801df078-5214-451c-a60e-b3b36b4e46e4",
+        "title": "Popular This Season",
+        "sources": [
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250227",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/POPULAR%20THIS%20SEASON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/POPULAR%20THIS%20SEASON.png",
+        "catalogSources": [
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250227"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "d06e8170-477d-45a4-8207-33d3a4c62b40",
+        "title": "Top Rated",
+        "sources": [
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250228",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TOP%20RATED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TOP%20RATED.png",
+        "catalogSources": [
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250228"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "079cca1b-9744-4820-8ee5-fcf146840224",
+        "title": "Most Popular",
+        "sources": [
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250229",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MOST%20POPULAR.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MOST%20POPULAR.png",
+        "catalogSources": [
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250229"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": null
+  },
+  {
+    "id": "4b2811eb-4d5f-4160-9fca-0fc9104e2806",
+    "title": "Demographics",
+    "folders": [
+      {
+        "id": "d7b32edc-b9c3-4f7d-8453-783135c8743b",
+        "title": "Shounen",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250231",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250232",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250233",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250234",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250235",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUNEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUNEN.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250231"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250232"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250233"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250234"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250235"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "39794c52-1a84-41e9-8942-2a81bb4e444f",
+        "title": "Seinen",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250238",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250239",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250240",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250241",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250242",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SEINEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SEINEN.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250238"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250239"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250240"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250241"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250242"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "86ea1889-42aa-4315-9b57-64bb2c42d230",
+        "title": "Shoujo",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250244",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250245",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250246",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250247",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250248",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUJO.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUJO.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250244"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250245"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250246"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250247"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250248"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      },
+      {
+        "id": "e68bf7f5-f2ff-4f8a-88ce-2038cf722e60",
+        "title": "Josei",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250250",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250251",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250252",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250253",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.250254",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "landscape",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/JOSEI.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/JOSEI.png",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250250"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250251"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250252"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250253"
+          },
+          {
+            "type": "all",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.250254"
+          }
+        ],
+        "focusGifEnabled": true,
+        "heroBackdropUrl": null
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": null
   }
 ]
