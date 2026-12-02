@@ -102,7 +102,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/WINTER.jpg"
       },
       {
         "id": "78b71efa-565b-4551-964a-96e3b15f4f2e",
@@ -203,7 +203,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SPRING.jpg"
       },
       {
         "id": "441b5b26-978c-4bbd-b2ed-7cef6b76a9a4",
@@ -304,7 +304,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SUMMER.jpg"
       },
       {
         "id": "5b0f09cc-57ee-42ca-a828-ababa5440166",
@@ -405,7 +405,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/FALL.jpg"
       }
     ],
     "pinToTop": false,

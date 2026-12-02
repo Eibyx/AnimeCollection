@@ -39,7 +39,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/TRENDING%20NOW.jpg"
       },
       {
         "id": "15263ccf-3651-44b5-bc7d-65a7b7c308f1",
@@ -77,7 +77,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/AIRING%20NOW.jpg"
       },
       {
         "id": "d94bcf4b-166d-4ce5-9d8a-1faf9cf5475f",
@@ -115,7 +115,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/NEW%20RELEASES.jpg"
       },
       {
         "id": "0f99a159-73d0-499e-bc96-0ebcb7d1915c",
@@ -153,7 +153,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/RECENTLY%20ADDED.jpg"
       },
       {
         "id": "fc42b17f-def8-48ab-8dcf-9531563ac238",
@@ -191,7 +191,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/COMING%20SOON.jpg"
       },
       {
         "id": "801df078-5214-451c-a60e-b3b36b4e46e4",
@@ -229,7 +229,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/POPULAR%20THIS%20SEASON.jpg"
       },
       {
         "id": "d06e8170-477d-45a4-8207-33d3a4c62b40",
@@ -267,7 +267,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/TOP%20RATED.jpg"
       },
       {
         "id": "079cca1b-9744-4820-8ee5-fcf146840224",
@@ -305,7 +305,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MOST%20POPULAR.jpg"
       }
     ],
     "pinToTop": false,

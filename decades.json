@@ -102,7 +102,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/1990s.jpg"
       },
       {
         "id": "57e82bfb-c36f-452b-b0f3-c0c78e332656",
@@ -203,7 +203,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/2000s.jpg"
       },
       {
         "id": "5169d1ee-5014-4d2a-88fd-d0a3eef04a40",
@@ -304,7 +304,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/2010s.jpg"
       },
       {
         "id": "3aa1e467-066f-41ea-9ad1-fb340deaa9a6",
@@ -405,7 +405,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": null
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/2020s.jpg"
       }
     ],
     "pinToTop": false,
