@@ -74,7 +74,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/1990s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/1990s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/1990s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -175,7 +175,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2000s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2000s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2000s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -276,7 +276,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2010s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2010s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2010s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -377,7 +377,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2020s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2020s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2020s.jpg",
         "catalogSources": [
           {
             "type": "series",

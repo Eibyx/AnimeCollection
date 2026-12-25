@@ -29,7 +29,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TRENDING%20NOW.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TRENDING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/TRENDING%20NOW.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -67,7 +67,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/AIRING%20NOW.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/AIRING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/AIRING%20NOW.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -105,7 +105,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/NEW%20RELEASES.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/NEW%20RELEASES.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/NEW%20RELEASES.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -143,7 +143,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/RECENTLY%20ADDED.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/RECENTLY%20ADDED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/RECENTLY%20ADDED.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -181,7 +181,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/COMING%20SOON.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/COMING%20SOON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/COMING%20SOON.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -219,7 +219,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/POPULAR%20THIS%20SEASON.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/POPULAR%20THIS%20SEASON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/POPULAR%20THIS%20SEASON.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -257,7 +257,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TOP%20RATED.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TOP%20RATED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/TOP%20RATED.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -295,7 +295,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MOST%20POPULAR.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MOST%20POPULAR.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MOST%20POPULAR.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -568,7 +568,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/ACTION.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/ACTION.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/ACTION.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -668,7 +668,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ACTION.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ACTION.jpg"
       },
       {
         "id": "3a73711a-ac5b-48da-bf6c-9a32045b3263",
@@ -876,7 +876,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/ADVENTURE.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/ADVENTURE.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/ADVENTURE.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -958,7 +958,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ADVENTURE.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ADVENTURE.jpg"
       },
       {
         "id": "5e7e1ebc-63e4-4ded-994c-21fc4bebd727",
@@ -1196,7 +1196,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/COMEDY.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/COMEDY.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/COMEDY.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -1290,7 +1290,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/COMEDY.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/COMEDY.jpg"
       },
       {
         "id": "8c54c10a-dda3-44d7-9c91-8c0c08a78ea1",
@@ -1513,7 +1513,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/CRIME.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/CRIME.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/CRIME.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -1601,7 +1601,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/CRIME.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/CRIME.jpg"
       },
       {
         "id": "4e5d167b-bee6-4559-9086-ee8c98aa914c",
@@ -1824,7 +1824,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/DRAMA.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/DRAMA.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/DRAMA.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -1912,7 +1912,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/DRAMA.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/DRAMA.jpg"
       },
       {
         "id": "4f3d5ed0-d254-408a-bf04-9df6f0694272",
@@ -2030,7 +2030,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/ECCHI.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/ECCHI.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/ECCHI.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -2076,7 +2076,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ECCHI.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ECCHI.jpg"
       },
       {
         "id": "a1eae5e6-1c15-4e11-8aeb-3081f2464ce5",
@@ -2419,7 +2419,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/FANTASY.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/FANTASY.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/FANTASY.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -2555,7 +2555,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/FANTASY.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/FANTASY.jpg"
       },
       {
         "id": "c2d2f01f-0ec2-4312-92cb-438643f7b750",
@@ -2778,7 +2778,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/HORROR.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/HORROR.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/HORROR.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -2866,7 +2866,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/HORROR.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/HORROR.jpg"
       },
       {
         "id": "0c4f65b3-df8c-4a23-ba4f-478a05683870",
@@ -3014,7 +3014,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MAHOU%20SHOUJO.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MAHOU%20SHOUJO.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MAHOU%20SHOUJO.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -3072,7 +3072,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MAHOU%20SHOUJO.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MAHOU%20SHOUJO.jpg"
       },
       {
         "id": "9fe4c828-b9fa-4a4d-b063-d82a37091b1f",
@@ -3250,7 +3250,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MECCHA.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MECCHA.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MECCHA.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -3320,7 +3320,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MECCHA.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MECCHA.jpg"
       },
       {
         "id": "142e50a7-fd83-42a4-983d-4998a58257cf",
@@ -3528,7 +3528,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MUSIC.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MUSIC.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MUSIC.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -3610,7 +3610,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MUSIC.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MUSIC.jpg"
       },
       {
         "id": "53c29fdf-c579-4ce6-a246-26bdeb75b7c1",
@@ -3803,7 +3803,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MYSTERY.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MYSTERY.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MYSTERY.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -3879,7 +3879,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MYSTERY.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/MYSTERY.jpg"
       },
       {
         "id": "6e007dec-66e9-41c0-b720-970b58022007",
@@ -4117,7 +4117,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/PSYCHOLOGICAL.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/PSYCHOLOGICAL.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/PSYCHOLOGICAL.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -4211,7 +4211,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/PSYCHOLOGICAL.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/PSYCHOLOGICAL.jpg"
       },
       {
         "id": "3831e8af-acd1-4b8a-bf52-a4c42fe7172f",
@@ -4584,7 +4584,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/ROMANCE.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/ROMANCE.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/ROMANCE.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -4732,7 +4732,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ROMANCE.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/ROMANCE.jpg"
       },
       {
         "id": "f0788b84-6c38-4376-a397-a1593a38a032",
@@ -5075,7 +5075,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SCI-FI.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SCI-FI.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SCI-FI.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -5211,7 +5211,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SCI-FI.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SCI-FI.jpg"
       },
       {
         "id": "b6b5217d-1a35-42a0-b4d9-f5c9fa547a99",
@@ -5494,7 +5494,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SLICE%20OF%20LIFE.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SLICE%20OF%20LIFE.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SLICE%20OF%20LIFE.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -5606,7 +5606,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SLICE%20OF%20LIFE.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SLICE%20OF%20LIFE.jpg"
       },
       {
         "id": "a1f256d1-e718-4d88-8ccf-5c411884e9fb",
@@ -6099,7 +6099,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SPORTS.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SPORTS.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SPORTS.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -6295,7 +6295,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SPORTS.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SPORTS.jpg"
       },
       {
         "id": "bcdf9d39-2571-4cad-a846-82ee48d9c628",
@@ -6608,7 +6608,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SUPERNATURAL.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SUPERNATURAL.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SUPERNATURAL.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -6732,7 +6732,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SUPERNATURAL.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SUPERNATURAL.jpg"
       },
       {
         "id": "e9b8405e-1085-4fe3-85cb-479a7dedc71a",
@@ -6970,7 +6970,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/THRILLER.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/THRILLER.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/THRILLER.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7064,7 +7064,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/THRILLER.png"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/THRILLER.jpg"
       }
     ],
     "pinToTop": false,
@@ -7147,7 +7147,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/WINTER.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/WINTER.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/WINTER.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7248,7 +7248,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SPRING.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SPRING.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SPRING.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7349,7 +7349,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SUMMER.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SUMMER.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SUMMER.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7450,7 +7450,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/FALL.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/FALL.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/FALL.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7561,7 +7561,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/1990s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/1990s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/1990s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7662,7 +7662,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2000s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2000s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2000s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7763,7 +7763,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2010s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2010s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2010s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7864,7 +7864,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/2020s.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/2020s.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/2020s.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -7990,7 +7990,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUNEN.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUNEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SHOUNEN.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -8112,7 +8112,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SEINEN.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SEINEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SEINEN.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -8234,7 +8234,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUJO.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUJO.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SHOUJO.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -8356,7 +8356,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/JOSEI.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/JOSEI.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/JOSEI.jpg",
         "catalogSources": [
           {
             "type": "series",

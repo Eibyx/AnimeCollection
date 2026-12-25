@@ -89,7 +89,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUNEN.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUNEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SHOUNEN.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -211,7 +211,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SEINEN.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SEINEN.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SEINEN.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -333,7 +333,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SHOUJO.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SHOUJO.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SHOUJO.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -455,7 +455,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/JOSEI.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/JOSEI.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/JOSEI.jpg",
         "catalogSources": [
           {
             "type": "series",

@@ -29,7 +29,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TRENDING%20NOW.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TRENDING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/TRENDING%20NOW.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -67,7 +67,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/AIRING%20NOW.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/AIRING%20NOW.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/AIRING%20NOW.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -105,7 +105,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/NEW%20RELEASES.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/NEW%20RELEASES.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/NEW%20RELEASES.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -143,7 +143,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/RECENTLY%20ADDED.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/RECENTLY%20ADDED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/RECENTLY%20ADDED.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -181,7 +181,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/COMING%20SOON.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/COMING%20SOON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/COMING%20SOON.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -219,7 +219,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/POPULAR%20THIS%20SEASON.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/POPULAR%20THIS%20SEASON.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/POPULAR%20THIS%20SEASON.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -257,7 +257,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/TOP%20RATED.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/TOP%20RATED.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/TOP%20RATED.jpg",
         "catalogSources": [
           {
             "type": "all",
@@ -295,7 +295,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/MOST%20POPULAR.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/MOST%20POPULAR.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MOST%20POPULAR.jpg",
         "catalogSources": [
           {
             "type": "all",

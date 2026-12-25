@@ -74,7 +74,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/WINTER.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/WINTER.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/WINTER.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -175,7 +175,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SPRING.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SPRING.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SPRING.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -276,7 +276,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/SUMMER.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/SUMMER.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/SUMMER.jpg",
         "catalogSources": [
           {
             "type": "series",
@@ -377,7 +377,7 @@
         "focusGifUrl": null,
         "heroVideoUrl": null,
         "titleLogoUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/logos/FALL.png",
-        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/fondos/FALL.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/FALL.jpg",
         "catalogSources": [
           {
             "type": "series",
