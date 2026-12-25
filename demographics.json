@@ -123,7 +123,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SHOUNEN.jpg"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/mosaicos/SHOUNEN.jpg"
       },
       {
         "id": "39794c52-1a84-41e9-8942-2a81bb4e444f",
@@ -245,7 +245,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SEINEN.jpg"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/mosaicos/SEINEN.jpg"
       },
       {
         "id": "86ea1889-42aa-4315-9b57-64bb2c42d230",
@@ -367,7 +367,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/SHOUJO.jpg"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/mosaicos/SHOUJO.jpg"
       },
       {
         "id": "e68bf7f5-f2ff-4f8a-88ce-2038cf722e60",
@@ -489,7 +489,7 @@
           }
         ],
         "focusGifEnabled": true,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/backdrops/JOSEI.jpg"
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/mosaicos/JOSEI.jpg"
       }
     ],
     "pinToTop": false,
