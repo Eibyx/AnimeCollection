@@ -17,7 +17,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250222",
+            "catalogId": "mdblist.88469",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.88468",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -35,7 +50,13 @@
             "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250222"
+            "catalogId": "mdblist.88469"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.88468"
           }
         ],
         "focusGifEnabled": true,
@@ -55,7 +76,7 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250223",
+            "catalogId": "mdblist.86214",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -73,7 +94,7 @@
             "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250223"
+            "catalogId": "mdblist.86214"
           }
         ],
         "focusGifEnabled": true,
@@ -84,7 +105,7 @@
         "title": "New Releases",
         "sources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": "None",
             "title": null,
             "sortBy": null,
@@ -93,7 +114,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250224",
+            "catalogId": "mdblist.2472",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.2483",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -108,10 +144,16 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/NEW%20RELEASES.jpg",
         "catalogSources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250224"
+            "catalogId": "mdblist.2472"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2483"
           }
         ],
         "focusGifEnabled": true,
@@ -131,7 +173,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250225",
+            "catalogId": "mdblist.31682",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.17433",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -149,7 +206,13 @@
             "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250225"
+            "catalogId": "mdblist.31682"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.17433"
           }
         ],
         "focusGifEnabled": true,
@@ -160,7 +223,7 @@
         "title": "Coming Soon",
         "sources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": "None",
             "title": null,
             "sortBy": null,
@@ -169,7 +232,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250226",
+            "catalogId": "mdblist.12244",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.82978",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -184,10 +262,16 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/COMING%20SOON.jpg",
         "catalogSources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250226"
+            "catalogId": "mdblist.12244"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.82978"
           }
         ],
         "focusGifEnabled": true,
@@ -198,7 +282,7 @@
         "title": "Popular This Season",
         "sources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": "None",
             "title": null,
             "sortBy": null,
@@ -207,7 +291,7 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250227",
+            "catalogId": "mdblist.18172",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -222,10 +306,10 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/POPULAR%20THIS%20SEASON.jpg",
         "catalogSources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250227"
+            "catalogId": "mdblist.18172"
           }
         ],
         "focusGifEnabled": true,
@@ -236,7 +320,7 @@
         "title": "Top Rated",
         "sources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": "None",
             "title": null,
             "sortBy": null,
@@ -245,7 +329,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250228",
+            "catalogId": "mdblist.13210",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.117957",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -260,10 +359,16 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/TOP%20RATED.jpg",
         "catalogSources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250228"
+            "catalogId": "mdblist.13210"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.117957"
           }
         ],
         "focusGifEnabled": true,
@@ -274,7 +379,7 @@
         "title": "Most Popular",
         "sources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": "None",
             "title": null,
             "sortBy": null,
@@ -283,7 +388,22 @@
             "filters": null,
             "sortHow": null,
             "provider": "addon",
-            "catalogId": "mdblist.250229",
+            "catalogId": "mdblist.13542",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "aio-metadata",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "mdblist.13541",
             "mediaType": null,
             "traktListId": null,
             "tmdbSourceType": null
@@ -298,10 +418,16 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Eibyx/AnimeCollection/main/portadas/MOST%20POPULAR.jpg",
         "catalogSources": [
           {
-            "type": "all",
+            "type": "series",
             "genre": null,
             "addonId": "aio-metadata",
-            "catalogId": "mdblist.250229"
+            "catalogId": "mdblist.13542"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.13541"
           }
         ],
         "focusGifEnabled": true,
